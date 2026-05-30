@@ -1,0 +1,30 @@
+name: Feature request / idea
+description: Suggest how the workbench should work.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What should Forge198x do? How should the edit → assemble → run → debug loop feel?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Editor / authoring
+        - Build (Asm198x integration)
+        - Run / debug (Emu198x integration)
+        - Project / workflow
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Prior art, examples, or constraints worth knowing.
+    validations:
+      required: false

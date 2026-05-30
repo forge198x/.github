@@ -1,0 +1,24 @@
+name: Bug report
+description: Something not working as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Forge198x is deferred and not yet built — so most reports here will be
+        about the repos, docs, or design rather than a running program. Please
+        describe what you expected and what you found instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you expect, and what did you find instead?
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where
+      description: Which repo or document, and any links.
+    validations:
+      required: false

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/forge198x/docs
+    about: Design notes and (eventually) user documentation.
+  - name: Question or discussion
+    url: https://github.com/forge198x/forge198x/discussions
+    about: For open-ended questions — especially welcome while the design is open.
