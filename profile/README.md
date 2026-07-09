@@ -1,12 +1,12 @@
 # Forge198x
 
-The development workbench for the 198x family — an environment for writing, assembling, running, and debugging vintage code in one loop, over the family's own toolchain and emulator.
+The development workbench for the 198x family — an environment for writing, assembling, building, running, and debugging vintage code in one loop, over the family's own toolchain, build tools, and emulator.
 
-Forge198x is the integrator: it drives [Asm198x](https://github.com/asm198x) to assemble and [Emu198x](https://github.com/emu198x) to run and debug, so the edit → assemble → run → debug cycle lives in one place instead of scattered across per-machine tools.
+Forge198x is the integrator: it drives [Asm198x](https://github.com/asm198x) to assemble, [Build198x](https://github.com/build198x) to convert/package assets where needed, and [Emu198x](https://github.com/emu198x) to run and debug, so the edit → assemble/build → run → debug cycle lives in one place instead of scattered across per-machine tools.
 
 ## Status — deferred
 
-Forge198x is deferred. It is gated on Asm198x's toolchain and Emu198x's debug surface maturing, so the repos currently hold design notes and future implementation space.
+Forge198x is deferred. It is gated on Asm198x, Build198x, and Emu198x surfaces maturing, so the repos currently hold design notes and future implementation space.
 
 The intended shape is a thin front-end over interfaces those projects already expose, with one rule: anything a human can do in Forge198x, an agent can do through the same tool surface.
 
@@ -17,4 +17,4 @@ The intended shape is a thin front-end over interfaces those projects already ex
 
 ## Part of the 198x family
 
-A sibling project to retro-computing curriculum, emulator, assembler, and cataloguing work that share a hardware-reference layer.
+Forge198x is the future workbench sibling in the 198x family, sharing the same hardware-reference and tooling layers as the curriculum, emulator, assembler, build-tools, and catalogue projects.
