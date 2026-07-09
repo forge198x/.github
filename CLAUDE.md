@@ -1,10 +1,6 @@
 # Forge198x — org container
 
-This folder is the local mirror of the **`forge198x` GitHub org**. It is a
-*container*, not a git repo: each subfolder is its own independent repo with its
-own history and remote (the same pattern as `Code198x/`, `Asm198x/`, and
-`Cat198x/`). The umbrella `198x/` repo gitignores this folder; commit inside
-the specific subfolder, never here.
+This folder is the org container for the **`forge198x` GitHub organisation**. It is not a Git repo; each child folder is an independent repo with its own remote. Commit inside the repo that owns the file.
 
 Forge198x is a deferred sibling of the 198x family — the development
 workbench / IDE that drives Asm198x (assemble) and Emu198x (run / debug). See the
