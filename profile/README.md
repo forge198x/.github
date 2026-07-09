@@ -6,13 +6,13 @@ Forge198x is the integrator: it drives [Asm198x](https://github.com/asm198x) to 
 
 ## Status — deferred
 
-Not built yet, and deliberately so. Forge198x is gated on its dependencies maturing first: Asm198x's toolchain and Emu198x's debug surface. Building the integrator before the things it integrates are stable would be building on sand. The repos exist to hold the work; the work waits.
+Forge198x is deferred. It is gated on Asm198x's toolchain and Emu198x's debug surface maturing, so the repos currently hold design notes and future implementation space.
 
 The intended shape is a thin front-end over interfaces those projects already expose, with one rule: anything a human can do in Forge198x, an agent can do through the same tool surface.
 
 ## Repositories
 
-- **[forge198x](https://github.com/forge198x/forge198x)** — the workbench itself (placeholder for now).
+- **[forge198x](https://github.com/forge198x/forge198x)** — deferred workbench repo.
 - **[docs](https://github.com/forge198x/docs)** — design notes, and user documentation in time.
 
 ## Part of the 198x family

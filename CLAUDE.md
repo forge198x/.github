@@ -11,15 +11,14 @@ workbench / IDE that drives Asm198x (assemble) and Emu198x (run / debug). See th
 umbrella context at [`../CLAUDE.md`](../CLAUDE.md) and the binding decision at
 [`../decisions/forge198x-ide.md`](../decisions/forge198x-ide.md).
 
-**Status: deferred.** Gated on Asm198x and Emu198x maturing. These repos hold the
-work; the build waits — don't start the IDE here until the decision record's gate
-is met.
+**Status: deferred.** Gated on Asm198x and Emu198x maturing. Treat these repos as
+design/documentation holders until the decision record's gate is met.
 
 ## Repos in this org
 
 | Folder | GitHub repo | Role |
 |--------|-------------|------|
-| [`forge198x/`](forge198x/) | `forge198x/forge198x` | **Flagship.** The workbench (placeholder for now). |
+| [`forge198x/`](forge198x/) | `forge198x/forge198x` | **Flagship.** Deferred workbench repo. |
 | [`.github/`](.github/) | `forge198x/.github` | Org profile (`profile/README.md`) and shared community-health files. |
 | [`docs/`](docs/) | `forge198x/docs` | Design notes; user docs in time. |
 
