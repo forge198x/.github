@@ -1,10 +1,12 @@
 # Forge198x — org container
 
+> Read [`PRINCIPLES.md`](.github/PRINCIPLES.md) first.
+
 This folder is the org container for the **`forge198x` GitHub organisation**. It is not a Git repo; each child folder is an independent repo with its own remote. Commit inside the repo that owns the file.
 
 Forge198x is a deferred sibling of the 198x family — the development
 workbench / IDE that drives Asm198x (assemble) and Emu198x (run / debug). See the
-umbrella context at [`../CLAUDE.md`](../CLAUDE.md) and the binding decision at
+umbrella context at [`../AGENTS.md`](../AGENTS.md) and the binding decision at
 [`../decisions/forge198x-ide.md`](../decisions/forge198x-ide.md).
 
 **Status: deferred.** Gated on Asm198x and Emu198x maturing. Treat these repos as
