@@ -18,3 +18,7 @@ The intended shape is a thin front-end over interfaces those projects already ex
 ## Part of the 198x family
 
 Forge198x is the future workbench sibling in the 198x family, sharing the same hardware-reference and tooling layers as the curriculum, emulator, assembler, build-tools, and catalogue projects.
+
+## Foundations
+
+Every project in the 198x family shares three documents: [why it exists](https://github.com/forge198x/.github/blob/main/MANIFESTO.md), [the principles it decides by](https://github.com/forge198x/.github/blob/main/PRINCIPLES.md), and [how it works on a subject](https://github.com/forge198x/.github/blob/main/PRACTICE.md).
