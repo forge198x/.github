@@ -1,6 +1,6 @@
 # Security policy
 
-Forge198x is deferred and not yet built, so there is no shipping code to attack
+Studio198x is deferred and not yet built, so there is no shipping code to attack
 today. When it exists it will be a front-end that drives other tools (Asm198x,
 Emu198x), so the realistic risks will be around how it handles untrusted projects
 and the inputs it passes through, rather than remote compromise. Reports are

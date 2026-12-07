@@ -1,10 +1,10 @@
-# Contributing to Forge198x
+# Contributing to Studio198x
 
-Thanks for taking a look. Forge198x is the 198x family's development workbench —
+Thanks for taking a look. Studio198x is the 198x family's development workbench —
 an IDE that drives Asm198x and Emu198x. It is **deferred**: gated on those two
 projects maturing first, so there is no build to contribute to yet.
 
-This file applies to every repo in the [forge198x](https://github.com/forge198x) org.
+This file applies to every repo in the [studio198x](https://github.com/studio198x) org.
 
 ## Right now
 
@@ -18,10 +18,10 @@ The stack isn't chosen yet (a VS Code extension and a TUI are both on the table)
 Once it is, this file gains the concrete build/check commands the other family
 repos have. Two principles are already fixed:
 
-- **Thin front-end, not a new backend.** Forge198x consumes Emu198x's
+- **Thin front-end, not a new backend.** Studio198x consumes Emu198x's
   scriptable / MCP surface and Asm198x's CLI; it does not reimplement assembly or
   emulation.
-- **Agent-native parity.** Anything a human can do in Forge198x, an agent can do
+- **Agent-native parity.** Anything a human can do in Studio198x, an agent can do
   through the same tool surface. A human-only path is a bug.
 
 ## Commits and PRs

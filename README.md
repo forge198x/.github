@@ -1,9 +1,9 @@
 # .github
 
-Org-level GitHub configuration for [Forge198x](https://github.com/forge198x).
+Org-level GitHub configuration for [Studio198x](https://github.com/studio198x).
 
 - [`profile/README.md`](profile/README.md) — the org profile page shown at
-  <https://github.com/forge198x>.
+  <https://github.com/studio198x>.
 
 Shared community-health files (CONTRIBUTING, SECURITY, SUPPORT, CODE_OF_CONDUCT,
 and the issue/PR templates) live here too; GitHub falls back to them for any repo
