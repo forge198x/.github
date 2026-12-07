@@ -12,7 +12,7 @@ The intended shape is a thin front-end over interfaces those projects already ex
 
 ## Repositories
 
-- **[studio198x](https://github.com/studio198x/forge198x)** — deferred workbench repo.
+- **[studio198x](https://github.com/studio198x/studio198x)** — deferred workbench repo, named after the sibling like every other flagship.
 - **[docs](https://github.com/studio198x/docs)** — design notes, and user documentation in time.
 
 ## Part of the 198x family

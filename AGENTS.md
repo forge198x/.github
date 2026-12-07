@@ -18,7 +18,7 @@ design/documentation holders until the decision record's gate is met.
 
 | Folder | GitHub repo | Role |
 |--------|-------------|------|
-| [`forge198x/`](forge198x/) | `studio198x/forge198x` | **Flagship.** Deferred workbench repo. |
+| [`studio198x/`](studio198x/) | `studio198x/studio198x` | **Flagship.** Deferred workbench repo. |
 | [`.github/`](.github/) | `studio198x/.github` | Org profile (`profile/README.md`) and shared community-health files. |
 | [`docs/`](docs/) | `studio198x/docs` | Design notes; user docs in time. |
 
