@@ -8,8 +8,8 @@ Studio198x is a deferred sibling of the 198x family — the creation
 sibling: the workbench that drives Asm198x (assemble), Emu198x (run / debug),
 Build198x and Play198x (media), per the decision that merged the earlier
 Forge198x and Studio198x-authoring records. See the
-umbrella context at [`../AGENTS.md`](../AGENTS.md) and the binding decision at
-[`../decisions/studio198x-absorbs-forge198x.md`](../decisions/studio198x-absorbs-forge198x.md).
+umbrella's project context (private; not part of this repository) and the binding decision, the
+umbrella's decision *Studio198x absorbs Forge198x* (private; not part of this repository).
 
 **Status: deferred.** Gated on Asm198x and Emu198x maturing. Treat these repos as
 design/documentation holders until the decision record's gate is met.
@@ -29,5 +29,5 @@ design/documentation holders until the decision record's gate is met.
 - **Thin front-end, not a backend** — Studio198x consumes Emu198x's MCP /
   scriptable surface and Asm198x's CLI; it does not reimplement them.
   Agent-native parity: no human-only paths.
-- **Cross-project decisions** live in the umbrella [`../decisions/`](../decisions/);
+- **Cross-project decisions** live in the umbrella's decisions (private; not part of this repository);
   Studio198x-only decisions live in this org's own `decisions/` folder once it starts.
